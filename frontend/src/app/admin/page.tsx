@@ -15,7 +15,7 @@ export default function AdminPage() {
       console.log("Token available:",!!token);
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/result",
+        "http://https://krikbuzz-live-wkwl.onrender.com/api/admin/result",
         {
           method: "POST",
           headers: {

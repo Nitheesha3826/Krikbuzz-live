@@ -49,7 +49,7 @@ if (!token) {
 const fetchLeaderboard = async () => {
   try {
     const response = await fetch(
-      "http://localhost:5000/api/leaderboard"
+      "http://https://krikbuzz-live-wkwl.onrender.com/api/leaderboard"
     );
 const responseText = await response.text();
 console.log("AI API response:", response.status, responseText);
@@ -69,7 +69,7 @@ const fetchChatMessages = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://localhost:5000/api/chat",
+      "http://https://krikbuzz-live-wkwl.onrender.com/api/chat",
       {
         headers: {
           Authorization: `Bearer ${token}`
@@ -94,7 +94,7 @@ const chatInterval=setInterval(()=>{
   const fetchMatches = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/matches"
+        "http://https://krikbuzz-live-wkwl.onrender.com/api/matches"
       );
 
       if (!response.ok) {
@@ -116,7 +116,7 @@ const chatInterval=setInterval(()=>{
   const fetchPrediction = async () => {
   try {
     const response = await fetch(
-      "http://localhost:5000/api/predictions?runs=120&wickets=3&overs=15&target=180"
+      "http://https://krikbuzz-live-wkwl.onrender.com/api/predictions?runs=120&wickets=3&overs=15&target=180"
     );
 
     const data = await response.json();
@@ -132,7 +132,7 @@ fetchMyPredictions();
 
   // Connect to WebSocket
   const socket = new WebSocket(
-    "ws://localhost:5000/ws?matchId=demo&since=0"
+    "wss://krikbuzz-live-wkwl.onrender.com/ws?matchId=demo&since=0"
   );
 
   socket.onopen = () => {
@@ -174,7 +174,7 @@ const fetchMyPredictions = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://localhost:5000/api/predictions/my",
+      "http://https://krikbuzz-live-wkwl.onrender.com/api/predictions/my",
       {
         headers: {
           Authorization: `Bearer ${token}`
@@ -196,7 +196,7 @@ const submitPrediction = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://localhost:5000/api/predictions",
+      "http://https://krikbuzz-live-wkwl.onrender.com/api/predictions",
       {
         method: "POST",
         headers: {
@@ -233,7 +233,7 @@ const sendMessage = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://localhost:5000/api/chat",
+      "http://https://krikbuzz-live-wkwl.onrender.com/api/chat",
       {
         method: "POST",
         headers: {
@@ -269,7 +269,7 @@ const askAI = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://localhost:5000/api/ai",
+      "http://https://krikbuzz-live-wkwl.onrender.com/api/ai",
       {
         method: "POST",
         headers: {
