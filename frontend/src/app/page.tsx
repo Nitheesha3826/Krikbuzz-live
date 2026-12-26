@@ -94,7 +94,7 @@ const chatInterval=setInterval(()=>{
   const fetchMatches = async () => {
     try {
       const response = await fetch(
-        "http://https://krikbuzz-live-wkwl.onrender.com/api/matches"
+       "https://krikbuzz-live-wkwl.onrender.com/api/predictions?runs=120&wickets=3&overs=15&target=180"
       );
 
       if (!response.ok) {
