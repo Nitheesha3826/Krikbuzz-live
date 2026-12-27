@@ -296,7 +296,7 @@ const askAI = async () => {
   }
 };
 
-const match = matches[0];
+const match = Array.isArray(matches) ? matches[0] : undefined;
   return (
     
     <main className="min-h-screen bg-[#07111f] text-white">
