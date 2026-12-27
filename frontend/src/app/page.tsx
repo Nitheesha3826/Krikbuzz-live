@@ -49,7 +49,7 @@ if (!token) {
 const fetchLeaderboard = async () => {
   try {
     const response = await fetch(
-      "http://https://krikbuzz-live-wkwl.onrender.com/api/leaderboard"
+      "https://krikbuzz-live-wkwl.onrender.com/api/leaderboard"
     );
 const responseText = await response.text();
 console.log("AI API response:", response.status, responseText);
@@ -69,7 +69,7 @@ const fetchChatMessages = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://https://krikbuzz-live-wkwl.onrender.com/api/chat",
+      "https://krikbuzz-live-wkwl.onrender.com/api/chat",
       {
         headers: {
           Authorization: `Bearer ${token}`
@@ -116,7 +116,7 @@ const chatInterval=setInterval(()=>{
   const fetchPrediction = async () => {
   try {
     const response = await fetch(
-      "http://https://krikbuzz-live-wkwl.onrender.com/api/predictions?runs=120&wickets=3&overs=15&target=180"
+      "https://krikbuzz-live-wkwl.onrender.com/api/predictions?runs=120&wickets=3&overs=15&target=180"
     );
 
     const data = await response.json();
@@ -174,7 +174,7 @@ const fetchMyPredictions = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://https://krikbuzz-live-wkwl.onrender.com/api/predictions/my",
+      "https://krikbuzz-live-wkwl.onrender.com/api/predictions/my",
       {
         headers: {
           Authorization: `Bearer ${token}`
@@ -196,7 +196,7 @@ const submitPrediction = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://https://krikbuzz-live-wkwl.onrender.com/api/predictions",
+      "https://krikbuzz-live-wkwl.onrender.com/api/predictions",
       {
         method: "POST",
         headers: {
@@ -233,7 +233,7 @@ const sendMessage = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://https://krikbuzz-live-wkwl.onrender.com/api/chat",
+      "https://krikbuzz-live-wkwl.onrender.com/api/chat",
       {
         method: "POST",
         headers: {
@@ -269,7 +269,7 @@ const askAI = async () => {
     const token = sessionStorage.getItem("token");
 
     const response = await fetch(
-      "http://https://krikbuzz-live-wkwl.onrender.com/api/ai",
+      "https://krikbuzz-live-wkwl.onrender.com/api/ai",
       {
         method: "POST",
         headers: {
