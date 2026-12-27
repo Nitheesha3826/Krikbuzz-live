@@ -94,7 +94,7 @@ const chatInterval=setInterval(()=>{
   const fetchMatches = async () => {
     try {
       const response = await fetch(
-       "https://krikbuzz-live-wkwl.onrender.com/api/predictions?runs=120&wickets=3&overs=15&target=180"
+       "https://krikbuzz-live-wkwl.onrender.com/api/matches"
       );
 
       if (!response.ok) {
@@ -102,7 +102,7 @@ const chatInterval=setInterval(()=>{
       }
 
       const data = await response.json();
-      setMatches(data.matches);
+     setMatches(Array.isArray(data.matches) ? data.matches : []);
       setError("");
     } catch (err) {
       setError("Backend connection failed. Check your server.");
